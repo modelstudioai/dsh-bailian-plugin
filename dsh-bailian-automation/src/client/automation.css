@@ -1,0 +1,97 @@
+.bailian-automation { height: 100%; overflow: auto; color: var(--dsw-alias-label-primary); padding: 28px clamp(24px, 4vw, 48px) 48px; box-sizing: border-box; font-size: 14px; }
+.bailian-automation header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.bailian-automation h1 { font-size: 22px; font-weight: 600; margin: 0; }
+.bailian-automation h2 { font-size: 16px; font-weight: 500; margin: 24px 0 12px; }
+.bailian-automation p { overflow-wrap: anywhere; }
+.bailian-automation-result-destination { max-width: 28rem; display: grid; gap: 6px; margin: 16px 0; }
+.bailian-automation-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.bailian-automation-toolbar { padding: 10px; border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-alias-bg-layer-1); }
+.bailian-automation-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin: 16px 0; }
+.bailian-automation-pagination span { min-width: 5em; text-align: center; color: var(--dsw-alias-label-secondary); font-size: 13px; }
+.bailian-automation .bailian-automation-task-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 12px; }
+.bailian-automation-task-list li { min-width: 0; }
+.bailian-automation-task-list button { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: start; height: 100%;
+  gap: 8px; padding: 14px; border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-alias-bg-layer-1); }
+.bailian-automation-task-list button > span:nth-child(n + 3) { grid-column: 1 / -1; color: var(--dsw-alias-label-secondary); font-size: 12px; }
+.bailian-automation-task-status { align-self: start; padding: 2px 6px; border-radius: 6px;
+  background: var(--dsw-alias-bg-module-platform); color: var(--dsw-alias-label-secondary); font-size: 12px; }
+.bailian-automation-task-status[data-status='active'] { color: var(--dsw-alias-state-success, #15803d); }
+.bailian-automation-list { padding: 0; list-style: none; }
+.bailian-automation-list button { width: 100%; text-align: start; display: flex; flex-wrap: wrap; gap: 12px; padding: 16px 12px; border: 0; border-bottom: 1px solid var(--dsw-alias-border-l3); background: transparent; color: inherit; cursor: pointer; font: inherit; }
+.bailian-automation-list button:hover { background: var(--dsw-alias-interactive-bg-hover); }
+.bailian-automation-list strong { font-weight: 500; overflow-wrap: anywhere; }
+.bailian-automation-list span { overflow-wrap: anywhere; }
+.bailian-automation-form { display: grid; gap: 12px; min-width: 0; }
+.bailian-automation-form label { display: grid; gap: 6px; }
+.bailian-automation-form select, .bailian-automation-form textarea, .bailian-automation select { padding: 8px; font: inherit; color: var(--dsw-alias-label-primary); background: var(--dsw-alias-bg-base); border: 1px solid var(--dsw-alias-border-l3); border-radius: 8px; min-width: 0; }
+/* 宽屏任务浮窗：primitives 对话框默认 380px 宽，七个字段纵向排列会超出视口。
+   这里加宽为两栏卡片，并让表单区在高度预算内滚动。 */
+div.bailian-automation-task-modal { width: min(900px, 100%); max-height: 100%; }
+/* 对话框内容是首个子 div（header + body），视口矮时让它自己滚，
+   而不是让 overflow:hidden 的卡片裁切掉下半张表单。 */
+div.bailian-automation-task-modal > div:first-child { min-height: 0; overflow-y: auto; }
+.bailian-automation-form-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px; align-items: stretch; }
+.bailian-automation-form-section { display: grid; gap: 14px; align-content: start; min-width: 0; }
+.bailian-automation-form-section > h3 { margin: 0; padding-bottom: 8px; border-bottom: 1px solid var(--dsw-alias-border-l3); font-size: 13px; font-weight: 500; color: var(--dsw-alias-label-secondary); }
+.bailian-automation-form-field { display: grid; gap: 6px; min-width: 0; }
+.bailian-automation-form select { height: 32px; padding: 0 8px; border-width: 0.5px; border-radius: var(--dsw-radius-md); background: var(--dsw-alias-bg-layer-1); cursor: pointer; }
+.bailian-automation-form-instruction textarea { border-width: 0.5px; border-radius: var(--dsw-radius-md); background: var(--dsw-alias-bg-layer-1); }
+.bailian-automation-form select:focus, .bailian-automation-form-instruction textarea:focus { border-color: var(--dsw-alias-state-business-primary); }
+.bailian-automation-form-head { display: flex; align-items: center; gap: 8px; min-height: 20px; }
+.bailian-automation-form-head > label { flex: 1; min-width: 0; }
+.bailian-automation-form-tag { flex: none; font-size: 12px; line-height: 18px; padding: 0 8px; border-radius: 999px; border: 1px solid var(--dsw-alias-border-l3); color: var(--dsw-alias-label-secondary); }
+.bailian-automation-form-more { flex: none; padding: 0; border: 0; background: transparent; color: var(--dsw-alias-label-secondary); font: inherit; font-size: 12px; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.bailian-automation-form-hint { margin: 0; font-size: 12px; line-height: 18px; color: var(--dsw-alias-label-secondary); }
+.bailian-automation-form-instruction { grid-template-rows: auto minmax(0, 1fr) auto; }
+.bailian-automation-form-instruction textarea { min-height: 220px; resize: vertical; line-height: 1.6; }
+.bailian-automation-form-schedule { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 24px; align-items: start; }
+.bailian-automation-form-schedule > h3 { grid-column: 1 / -1; }
+.bailian-automation-weekdays { border: 0; margin: 0; padding: 0; min-width: 0; }
+.bailian-automation-weekdays legend { padding: 0; margin-bottom: 6px; }
+.bailian-automation-weekdays > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.bailian-automation-weekdays button { padding: 5px 8px; font: inherit; color: inherit; background: transparent; border: 1px solid var(--dsw-alias-border-l3); border-radius: 6px; cursor: pointer; }
+.bailian-automation-weekdays button[aria-pressed="true"] { color: var(--dsw-alias-state-business-primary, Highlight); border-color: currentColor; }
+.bailian-automation-input-files { margin: 0; padding: 0; list-style: none; }
+.bailian-automation-input-files li { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.bailian-automation-input-files li code { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .bailian-automation-form-grid, .bailian-automation-form-schedule { grid-template-columns: minmax(0, 1fr); }
+  .bailian-automation-form-instruction { grid-template-rows: none; }
+}
+/* 矮窗口下压缩指令区，尽量一屏装下整张表单。 */
+@media (max-height: 760px) {
+  .bailian-automation-form-grid { gap: 16px 24px; }
+  .bailian-automation-form-section { gap: 10px; }
+  .bailian-automation-form-instruction textarea { min-height: 132px; }
+}
+.bailian-automation-text { white-space: pre-wrap; }
+.bailian-automation-event { padding: 12px 0; border-bottom: 1px solid var(--dsw-alias-border-l3); }
+.bailian-automation-loading { display: grid; place-items: center; min-height: 120px; }
+.bailian-automation button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* 运行历史弹窗：左侧运行列表、右侧选中运行的只读结果，各自独立滚动。
+   primitives 对话框卡片是 overflow:hidden 的 flex 列且默认 380px 宽——
+   卡片收 max-height:100%、content 段 flex 收缩、分栏自身 overflow-y:auto，
+   长内容才不会被裁切或吞掉滚轮。 */
+div.bailian-automation-history-modal { width: min(960px, 100%); max-height: 100%; }
+.bailian-automation-history-content { flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.bailian-automation-history-content > div:last-child { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+.bailian-automation-history { flex: 1 1 auto; min-height: 240px; display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 0; }
+.bailian-automation-history-runs { min-width: 0; overflow-y: auto; display: grid; gap: 8px; align-content: start; padding-right: 16px; border-right: 1px solid var(--dsw-alias-border-l3); }
+.bailian-automation-history-runs .bailian-automation-list button { display: grid; gap: 4px; padding: 10px 8px; }
+.bailian-automation-history-runs .bailian-automation-list span { font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.bailian-automation-history-detail { min-width: 0; min-height: 0; overflow-y: auto; display: grid; gap: 12px; align-content: start; padding-left: 16px; }
+.bailian-automation-history-detail-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.bailian-automation-history-detail-head > span { font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.bailian-automation-run-status { font-weight: 500; }
+.bailian-automation-run-succeeded { color: var(--dsw-alias-state-success, #16a34a); }
+.bailian-automation-run-failed { color: var(--dsw-alias-state-danger, #dc2626); }
+.bailian-automation-run-running { color: var(--dsw-alias-state-business-primary, #2563eb); }
+.bailian-automation-run-current { background: var(--dsw-alias-interactive-bg-hover); }
+@media (max-width: 720px) {
+  .bailian-automation-history { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(120px, 40%) minmax(0, 1fr); }
+  .bailian-automation-history-runs { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--dsw-alias-border-l3); padding-bottom: 12px; }
+  .bailian-automation-history-detail { padding-left: 0; }
+}

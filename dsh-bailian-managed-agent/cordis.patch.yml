@@ -1,0 +1,5 @@
+- insert:
+    - id: bailian-shared
+      name: dsh-bailian-managed-agent/shared
+    - id: bailian-managed-agent
+      name: dsh-bailian-managed-agent

@@ -1,0 +1,93 @@
+.bailian-market { overflow: auto; height: 100%; box-sizing: border-box; padding: max(32px, env(safe-area-inset-top)) 32px 48px; color: var(--dsw-alias-label-primary); font-family: var(--dsw-font-family); }
+.bailian-market > * { max-width: 960px; margin-inline: auto; }
+.bailian-market header, .bailian-section-title, .bailian-row, .bailian-form-actions { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.bailian-market header { align-items: flex-start; flex-wrap: wrap; margin-bottom: 28px; }
+.bailian-market h1 { font-size: 22px; font-weight: 600; margin: 0 0 8px; }
+.bailian-market h2 { font-size: 18px; font-weight: 500; margin: 0 0 16px; }
+.bailian-market h3 { font-size: 14px; font-weight: 500; margin: 0 0 6px; }
+.bailian-market p { color: var(--dsw-alias-label-secondary); font-size: 13px; line-height: 1.7; margin: 8px 0; }
+.bailian-market a { color: var(--dsw-alias-link); font-size: 14px; overflow-wrap: anywhere; }
+.bailian-market section { border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg); padding: 24px; margin-bottom: 20px; }
+.bailian-field { display: flex; flex-direction: column; gap: 8px; min-width: 0; font-size: 13px; }
+.bailian-field select { padding: 10px; background: var(--dsw-alias-bg-module-platform); color: var(--dsw-alias-label-primary); border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-sm); min-width: 0; }
+.bailian-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.bailian-form input { width: 100%; min-width: 0; box-sizing: border-box; }
+.bailian-wide { grid-column: 1 / -1; }
+.bailian-form-actions { font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.bailian-row { padding: 16px 0; border-top: 1px solid var(--dsw-alias-border-l3); }
+.bailian-row > div { min-width: 0; }
+.bailian-row code { overflow-wrap: anywhere; font-size: 12px; color: var(--dsw-alias-label-tertiary); }
+.bailian-badge { flex-shrink: 0; font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.bailian-empty { padding-block: 28px; }
+.bailian-links { display: flex; gap: 24px; flex-wrap: wrap; }
+.bailian-notice { color: var(--dsw-alias-state-error-primary); margin-block: 16px; }
+@media (max-width: 600px) {
+  .bailian-market { padding: 24px 16px; }
+  .bailian-market section { padding: 16px; }
+  .bailian-form { grid-template-columns: minmax(0, 1fr); }
+  .bailian-section-title { align-items: stretch; flex-direction: column; }
+  .bailian-row { align-items: flex-start; flex-wrap: wrap; }
+}
+.bailian-market:has(.bailian-square) > * { max-width: 1440px; }
+.bailian-toolbar, .bailian-catalog-toolbar, .bailian-search, .bailian-view-switch { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.bailian-toolbar { margin-bottom: 20px; }
+.bailian-toolbar > button:last-child { margin-left: auto; }
+.bailian-catalog-toolbar { margin-bottom: 16px; padding: 10px; border: 1px solid var(--dsw-alias-border-l3);
+  border-radius: var(--dsw-radius-lg); background: var(--dsw-alias-bg-layer-1); }
+.bailian-catalog-toolbar h2 { margin: 0 auto 0 0; }
+.bailian-search { flex: 1 1 240px; max-width: 420px; flex-wrap: nowrap; }
+.bailian-search input { min-width: 0; width: 100%; }
+.bailian-count { font-size: 13px; color: var(--dsw-alias-label-secondary); margin-left: 8px; }
+.bailian-catalog-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
+.bailian-catalog-layout.with-filters { grid-template-columns: minmax(0, 1fr) 180px; }
+.bailian-results { min-width: 0; }
+.bailian-model-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.bailian-model-list { display: grid; gap: 16px; }
+.bailian-model-card { border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg); padding: 20px; min-width: 0; display: flex; flex-direction: column; background: var(--dsw-alias-bg-layer-1); }
+.bailian-card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.bailian-card-top button { margin-left: auto; flex-shrink: 0; }
+.bailian-model-mark { color: var(--dsw-alias-link); display: flex; }
+.bailian-provider { font-size: 12px; color: var(--dsw-alias-label-secondary); overflow-wrap: anywhere; }
+.bailian-model-card h3 { font-size: 18px; overflow-wrap: anywhere; }
+.bailian-model-card code { font-size: 12px; color: var(--dsw-alias-label-secondary); overflow-wrap: anywhere; }
+.bailian-model-identity { min-height: 70px; }
+.bailian-description { margin-block: 8px 12px; font-size: 13px; color: var(--dsw-alias-label-secondary); }
+.bailian-description summary { list-style: none; }
+.bailian-description summary::-webkit-details-marker { display: none; }
+.bailian-description-preview { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; line-height: 1.7; min-height: 66px; overflow-wrap: anywhere; }
+.bailian-description-action { display: block; width: fit-content; margin-top: 6px; color: var(--dsw-alias-link); font-size: 12px; }
+.bailian-description-less, .bailian-description[open] .bailian-description-more, .bailian-description[open] .bailian-description-preview { display: none; }
+.bailian-description[open] .bailian-description-less { display: inline; }
+.bailian-description p { overflow-wrap: anywhere; }
+.bailian-model-card .bailian-model-availability { font-size: 12px; margin-block: 0 16px; }
+.bailian-model-card > .bailian-price { padding-top: 16px; }
+.bailian-description summary:focus-visible { outline: 2px solid var(--dsw-alias-link); outline-offset: 4px; border-radius: var(--dsw-radius-sm); }
+.bailian-modalities { font-size: 13px; margin-block: 12px; }
+.bailian-tags { display: flex; flex-wrap: wrap; gap: 8px; min-height: 24px; margin-bottom: 12px; }
+.bailian-tags span { padding: 4px 8px; border-radius: var(--dsw-radius-sm); background: var(--dsw-alias-bg-module-platform); font-size: 12px; }
+.bailian-price { margin-top: auto; font-size: 13px; }
+.bailian-market summary { cursor: pointer; line-height: 1.7; }
+.bailian-specs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 0;
+  padding: 10px; background: var(--dsw-alias-bg-module-platform); border-radius: var(--dsw-radius-md); }
+.bailian-specs div { display: flex; flex-direction: column-reverse; gap: 6px; min-width: 0; }
+.bailian-specs dt { font-size: 12px; color: var(--dsw-alias-label-secondary); }
+.bailian-specs dd { margin: 0; font-size: 20px; overflow-wrap: anywhere; }
+.bailian-filters { border-left: 1px solid var(--dsw-alias-border-l3); padding-left: 20px; }
+.bailian-filters h3 { margin-block: 16px; }
+.bailian-category-list { display: grid; gap: 4px; margin-bottom: 24px; }
+.bailian-category-list button { justify-content: flex-start; }
+.bailian-square button[aria-pressed='true'] { background: var(--dsw-alias-bg-module-platform); color: var(--dsw-alias-link); outline: 1px solid var(--dsw-alias-border-l3); }
+.bailian-catalog-empty { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 64px 24px; border: 1px dashed var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg); gap: 12px; }
+.bailian-catalog-empty h3 { font-size: 18px; }
+.bailian-catalog-empty p { max-width: 460px; }
+.bailian-pagination { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 24px; font-size: 13px; }
+.bailian-skeleton { min-height: 360px; border-radius: var(--dsw-radius-lg); background: var(--dsw-alias-bg-module-platform); border: 1px solid var(--dsw-alias-border-l3); }
+.bailian-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 900px) {
+  .bailian-catalog-layout.with-filters { grid-template-columns: minmax(0, 1fr); }
+  .bailian-filters { grid-row: 1; border-left: 0; padding: 16px; border: 1px solid var(--dsw-alias-border-l3); border-radius: var(--dsw-radius-lg); }
+  .bailian-category-list { display: flex; flex-wrap: wrap; margin-bottom: 16px; }
+}
+@media (pointer: coarse) { .bailian-square input, .bailian-square select { font-size: 16px; } }
+.bailian-search > button { flex-shrink: 0; white-space: nowrap; }
+.bailian-catalog-toolbar h2 { flex-shrink: 0; }

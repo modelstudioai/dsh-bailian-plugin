@@ -1,0 +1,10 @@
+{
+  "name": "dsh-bailian-plugin-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node run.mjs", "test:release": "node release.mjs" },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "playwright": "1.65.1"
+  }
+}

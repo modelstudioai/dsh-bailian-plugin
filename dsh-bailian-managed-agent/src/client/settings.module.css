@@ -1,0 +1,30 @@
+.section h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--dsw-alias-border-primary, #8884);
+  border-radius: 14px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 22px;
+  font-size: 14px;
+}
+
+.row + .row {
+  border-top: 1px solid var(--dsw-alias-border-primary, #8884);
+}
+
+.error {
+  margin: 0;
+  padding: 0 22px 14px;
+  color: var(--dsw-alias-label-danger, #cd3b44);
+  font-size: 13px;
+}

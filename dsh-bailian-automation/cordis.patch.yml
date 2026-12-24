@@ -1,0 +1,5 @@
+- insert:
+    - id: bailian-shared
+      name: dsh-bailian-automation/shared
+    - id: bailian-automation
+      name: dsh-bailian-automation

@@ -1,0 +1,6 @@
+{
+  "name": "@bailian/dsh-shared-source",
+  "private": true,
+  "license": "MIT",
+  "type": "module"
+}

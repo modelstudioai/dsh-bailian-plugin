@@ -1,0 +1,7 @@
+.bailian-run-artifact-list { padding: 12px 0; border-block: 1px solid var(--dsw-alias-border-l3); }
+.bailian-run-artifact-list h3 { margin: 0 0 8px; font-size: 13px; font-weight: 500; }
+.bailian-run-artifact-list p, .bailian-run-artifact-list ul { margin: 0; }
+.bailian-run-artifact-list ul { padding: 0; list-style: none; }
+.bailian-run-artifact-list li, .bailian-run-artifact-list-actions { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 0; }
+.bailian-run-artifact-list li > span { min-width: 0; overflow-wrap: anywhere; }
+.bailian-run-artifact-list li > small { color: var(--dsw-alias-label-secondary); text-align: end; }

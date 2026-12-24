@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "dsh": {
+    "baseline": "0.2.2-rc.5",
+    "legacy": ["0.2.1-rc.5"],
+    "previews": ["0.2.3-alpha.2", "0.2.3-alpha.3", "0.2.3-alpha.4"]
+  },
+  "modules": {
+    "dsh-bailian-managed-agent": "bailian-managed-agent",
+    "dsh-bailian-automation": "bailian-automation",
+    "dsh-bailian-mcp": "bailian-mcp",
+    "dsh-bailian-model": "bailian-model",
+    "dsh-bailian-skill": "bailian-skill"
+  }
+}
